@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.data/
+.env*
+public/ocr/
+tmp/
+__pycache__/
+*.log
+*.webm
+*.zip
+ChatGPT-chat.md
+tools/script.json

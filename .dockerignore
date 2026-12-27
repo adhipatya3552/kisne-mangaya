@@ -1,0 +1,14 @@
+**
+!index.html
+!package.json
+!package-lock.json
+!vite.config.ts
+!tsconfig.json
+!server.mjs
+!src/
+!src/**
+!public/
+!public/**
+public/ocr/
+!tools/
+!tools/assets.mjs

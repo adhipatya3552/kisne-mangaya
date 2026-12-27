@@ -1,0 +1,10 @@
+{
+  "en-match": "The visible details match. A copied label can also match. This cannot verify the package contents or the courier.",
+  "en-uncertain": "Unable to confirm the parcel. Pause before paying. Check with the buyer or in the original shopping app.",
+  "en-mismatch": "Payment mismatch. The amount or payment method differs. Please check with the buyer before paying.",
+  "en-unexpected": "Unexpected delivery. The reference does not match an expected parcel. Confirm with the buyer before paying.",
+  "hi-match": "पार्सल की जानकारी मेल खाती है। नकली लेबल भी मेल खा सकता है। इससे अंदर के सामान या कूरियर की पुष्टि नहीं होती।",
+  "hi-uncertain": "पार्सल की पुष्टि नहीं हुई। अभी भुगतान न करें। खरीदार से पूछें या शॉपिंग ऐप में जाँचें।",
+  "hi-mismatch": "भुगतान की जानकारी अलग है। अभी पैसे न दें। पहले खरीदार से पूछें या शॉपिंग ऐप में जाँचें।",
+  "hi-unexpected": "इस पार्सल की आईडी किसी भी ऑर्डर से मेल नहीं खाती। भुगतान से पहले खरीदार से पूछें।"
+}
