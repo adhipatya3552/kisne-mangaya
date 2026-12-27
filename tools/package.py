@@ -17,7 +17,7 @@ files=['README.md','THIRD_PARTY.txt','package.json','package-lock.json','tsconfi
 for folder in ['test','src','tools','public','dist','evidence']:
     for p in (root/folder).rglob('*'):
         if not p.is_file() or p.is_symlink() or '__pycache__' in p.parts or p.name.startswith('.') or (root/'public/ocr') in p.parents:continue
-        assert p.suffix.lower() in {'.ts','.tsx','.js','.mjs','.css','.html','.svg','.png','.pdf','.woff2','.gz','.wav','.txt','.md','.py','.json','.ps1','.mp4'},p
+        assert p.suffix.lower() in {'.ts','.tsx','.js','.mjs','.css','.html','.svg','.png','.pdf','.woff2','.gz','.wav','.txt','.md','.py','.json','.ps1','.mp4','.srt'},p
         files.append(p.relative_to(root).as_posix())
 with zipfile.ZipFile(out,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as archive:
     for name in sorted(files):

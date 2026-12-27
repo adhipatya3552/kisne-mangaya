@@ -1,6 +1,6 @@
 # Verification record
 
-Local production build on Windows, Node 24.16.0, Python 3.13, Playwright Chromium. All parcel data here is fictional. The walkthrough uses browser screenshots and synthesized narration, with pauses between scenes. The test suite performs the interactions.
+Local production build on Windows, Node 24.16.0, Python 3.13, Playwright Chromium. All parcel data here is fictional. The film animates high-resolution captures of the production build, driven end to end over local TLS by `tools/film/capture.py`, which also asserts each displayed outcome. The doorstep scenes, camera view, status bars and diagrams are illustrations. Waiting time is shortened.
 
 ## What passed
 

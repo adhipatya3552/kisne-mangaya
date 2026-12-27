@@ -1,0 +1,23 @@
+[
+ {"id": "maa", "who": "maa", "text": "बेटा, पार्सल आया है। किसने मंगाया?", "en": "Beta, there's a parcel here. Who ordered it?", "at": 6.9},
+ {"id": "n01", "who": "narrator", "text": "You're in class, with your phone on silent. At home, there's a parcel at the door.", "at": 2.1},
+ {"id": "courier", "who": "courier", "text": "नौ सौ निन्यानवे रुपये दीजिए।", "en": "999 rupees, please.", "at": 11.25},
+ {"id": "n02", "who": "narrator", "text": "The label says eight ninety-nine. The courier says nine ninety-nine. And your mother has to decide, right now, whether to pay.", "at": 13.7},
+ {"id": "title", "who": "maa", "text": "किसने मंगाया?", "en": "Who ordered it?", "at": 22.75},
+ {"id": "n03", "who": "narrator", "text": "In Hindi, that means: who ordered it? It's the question this app helps a family answer, before anyone pays.", "at": 24.4},
+ {"id": "n04", "who": "narrator", "text": "It starts with the buyer. Drop in an order confirmation, and it's read right there on your own device. The lines it used are highlighted, so you can check them.", "at": 31.6},
+ {"id": "n05", "who": "narrator", "text": "Add up to six parcels, choose when the link expires, and share one private card.", "at": 40.6},
+ {"id": "n06", "who": "narrator", "text": "At home, your family just opens the link. There's nothing to install, and no sign-in. They photograph the label, and the app reads it.", "at": 47.2},
+ {"id": "n07", "who": "narrator", "text": "Then they enter what the courier is asking for. Nine ninety-nine.", "at": 56.3},
+ {"id": "n08", "who": "narrator", "text": "Payment mismatch. That's a hundred rupees more than the order. So they pause, before paying.", "at": 60.9},
+ {"id": "n09", "who": "narrator", "text": "One tap switches it to Hindi, and it can read the result aloud.", "at": 67.5},
+ {"id": "n10", "who": "narrator", "text": "Labels can be confusing. This one shows an invoice of four ninety-nine, but it's already prepaid. The amount due is zero.", "at": 77.3},
+ {"id": "n11", "who": "narrator", "text": "Here, the price looks familiar, but the tracking number is off by a single digit. That's an unexpected delivery.", "at": 85.5},
+ {"id": "n12", "who": "narrator", "text": "And if a label is damaged, the app won't guess. It says it cannot confirm.", "at": 92.4},
+ {"id": "n13", "who": "narrator", "text": "So how does it work? The AI does the reading. A neural network recognises English and Hindi text, a barcode scan cross-checks the tracking number, and a small classifier suggests payment lines when the wording is unclear.", "at": 97.7},
+ {"id": "n14", "who": "narrator", "text": "But the AI never makes the decision. Plain, testable rules compare the full I.D., the payment type, and the exact amount.", "at": 112.1},
+ {"id": "n15", "who": "narrator", "text": "Photos stay on the device. Each card is encrypted in the browser, and the server never gets the key. And the buyer can revoke a link at any time.", "at": 120.9},
+ {"id": "n16", "who": "narrator", "text": "It passes sixteen automated test groups, using fictional parcels. It can't see inside the box, and a copied label can still match. The next step is testing it with real families.", "at": 129.8},
+ {"id": "end", "who": "maa", "text": "किसने मंगाया?", "en": "Who ordered it?", "at": 142.6},
+ {"id": "n17", "who": "narrator", "text": "Check before you pay.", "at": 144.3, "rate": "-14%"}
+]
